@@ -1,0 +1,43 @@
+import { useParams, Link, useNavigate } from "react-router-dom";
+import { useEffect, useState } from "react";
+import { useCart } from "../context/CartContext";
+
+export default function ProductDetails() {
+  const { id } = useParams();
+  const [product, setProduct] = useState(null);
+  const { addToCart } = useCart();
+  const navigate = useNavigate();
+
+  useEffect(() => {
+    fetch(`http://localhost:3000/products/${id}`)
+      .then((response) => response.json())
+      .then((data) => setProduct(data));
+  }, [id]);
+
+  if (!product) {
+    return <p>Loading Products...</p>;
+  }
+
+  function handleAdd() {
+    addToCart(product);
+    navigate("/checkout");
+  }
+
+  return (
+    <section className="product-details">
+        <div className="product-wrapper">
+          <div className="card">
+          <Link className="btn btn-secondary" to="/store">← Back to store</Link>
+          <img src={product.thumbnail} alt={product.title} />
+          <h1>{product.title}</h1>
+          <p>{product.description}</p>
+          <p><strong>Price:</strong> Ksh {product.price}</p>
+          <p><strong>Category:</strong> {product.category}</p>
+          <p><strong>Brand:</strong> {product.brand}</p>
+          <p><strong>Rating:</strong> {product.rating}</p>
+          <button className="btn btn-dark" onClick={handleAdd}>Add to cart</button>
+        </div>
+      </div>
+    </section>
+  );
+}

@@ -1,0 +1,78 @@
+{
+  "$schema": "./node_modules/json-server/schema.json",
+
+   "products": [
+    {
+      "id": "1",
+      "title": "Chicken legs",
+      "description": "Balanced food with protein for adult canines",
+      "price": 200,
+      "category": "Food",
+      "brand": "",
+      "thumbnail": "https://placehold.co/300x300?text=Dog+Food"
+    },
+    {
+      "id": "2",
+      "title": "chicken heads",
+      "description": "Nutrient-rich food that supports healthy growth in canines",
+      "price": 200,
+      "category": "Food",
+      "brand": "",
+      "thumbnail": "https://placehold.co/300x300?text=Kitten+Food"
+    },
+    {
+      "id": "3",
+      "title": "Flea and Tick Shampoo",
+      "description": "Gentle shampoo for dogs that helps remove fleas and ticks. Follow the label directions",
+      "price": 1200,
+      "category": "Health & Grooming",
+      "brand": "VetCare",
+      "thumbnail": "https://placehold.co/300x300?text=Shampoo"
+    },
+    {
+      "id": "4",
+      "title": "Cat Litter",
+      "description": "Clumping litter with odour control for indoor cats",
+      "price": 1500,
+      "category": "Hygiene",
+      "brand": "CleanPaws",
+      "thumbnail": "https://placehold.co/300x300?text=Cat+Litter"
+    },
+    {
+      "id": "5",
+      "title": "Pet Carrier",
+      "description": "Ventilated, secure carrier for vet visits and travel.",
+      "price": 4000,
+      "category": "Travel",
+      "brand": "SafeTails",
+      "thumbnail": "https://placehold.co/300x300?text=Carrier"
+    },
+    {
+      "id": "6",
+      "title": "Dog Leash and Collar Set",
+      "description": "Durable, adjustable nylon leash and collar.",
+      "price": 2000,
+      "category": "Accessories",
+      "brand": "SafeTails",
+      "thumbnail": "https://placehold.co/300x300?text=Leash+Set"
+    },
+    {
+      "id": "7",
+      "title": "Grooming Brush",
+      "description": "Soft-bristle brush that removes loose fur from cats and dogs.",
+      "price": 500,
+      "category": "Health & Grooming",
+      "brand": "CleanPaws",
+      "thumbnail": "https://placehold.co/300x300?text=Brush"
+    },
+    {
+      "id": "8",
+      "title": "Poultry Feeder",
+      "description": "Easy-to-clean feeder that reduces feed waste for chickens.",
+      "price": 1000,
+      "category": "Poultry Supplies",
+      "brand": "FarmMate",
+      "thumbnail": "https://placehold.co/300x300?text=Feeder"
+    }
+  ]
+}
