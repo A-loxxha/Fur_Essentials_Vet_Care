@@ -14,7 +14,7 @@ useEffect(()=>{
     .catch((error)=> console.error(error))
 },[])
 
-    if(!products){
+    if(products.length === 0){
         return <h1>....Loading Products</h1>
     }
 

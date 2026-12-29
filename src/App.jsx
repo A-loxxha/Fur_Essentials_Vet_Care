@@ -32,7 +32,7 @@ export default function App(){
         <Route path="/services" element={<Services/>}/>
         <Route path="/store" element={<Store/>}/>
         <Route path="/serve" element={<ServiceDetails/>}/>
-        <Route path="/store/:id" element={<ProductDetails/>} />
+        <Route path="/store/:_id" element={<ProductDetails/>} />
         <Route path="/checkout" element={<Checkout/>}/>
       </Routes>
       <Footer/>

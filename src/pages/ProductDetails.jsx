@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import { useCart } from "../context/CartContext";
 
 export default function ProductDetails() {
-  const { id } = useParams();
+  const { _id } = useParams();
   const [product, setProduct] = useState(null);
   const { addToCart } = useCart();
   const navigate = useNavigate();
@@ -12,7 +12,7 @@ export default function ProductDetails() {
     fetch(`${import.meta.env.VITE_API_URL}/products/${_id}`)
       .then((response) => response.json())
       .then((data) => setProduct(data));
-  }, [id]);
+  }, [_id]);
 
   if (!product) {
     return <p>Loading Products...</p>;
