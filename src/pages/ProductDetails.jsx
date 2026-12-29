@@ -9,7 +9,7 @@ export default function ProductDetails() {
   const navigate = useNavigate();
 
   useEffect(() => {
-    fetch(`${import.meta.env.VITE_API_URL}/products/${id}`)
+    fetch(`${import.meta.env.VITE_API_URL}/products/${_id}`)
       .then((response) => response.json())
       .then((data) => setProduct(data));
   }, [id]);
