@@ -8,9 +8,10 @@ export default function Store(){
 const [products, setProducts] = useState([])
 
 useEffect(()=>{
-    fetch("http://localhost:3000/products")
+    fetch(`${import.meta.env.VITE_API_URL}/products`)
     .then((response)=> response.json())
     .then((data)=> setProducts(data))
+    .catch((error)=> console.error(error))
 },[])
 
     if(!products){
