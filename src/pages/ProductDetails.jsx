@@ -9,10 +9,14 @@ export default function ProductDetails() {
   const navigate = useNavigate();
 
   useEffect(() => {
-    fetch(`${import.meta.env.VITE_API_URL}/products/${_id}`)
-      .then((response) => response.json())
-      .then((data) => setProduct(data));
-  }, [_id]);
+  fetch(`${import.meta.env.VITE_API_URL}/products/${_id}`)
+    .then((response) => {
+      if (!response.ok) throw new Error("Product not found");
+      return response.json();
+    })
+    .then((data) => setProduct(data))
+    .catch((error) => console.error(error));
+}, [_id]);
 
   if (!product) {
     return <p>Loading Products...</p>;

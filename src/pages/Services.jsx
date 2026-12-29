@@ -7,7 +7,7 @@ export default function Services(){
             <h1>Store</h1>
             <div className="item-card">
                 <div className="card">
-                    <Link className="card" to="/store"><img src="http://cdn.pixabay.com/photo/2018/02/18/13/57/dog-treats-3162326_1280.jpg" alt="Image" /></Link>
+                    <Link className="card" to="/store"><img src="https://cdn.pixabay.com/photo/2018/02/18/13/57/dog-treats-3162326_1280.jpg" alt="Image" /></Link>
                     <div className="card-body">
                         <h5 className="card-title"></h5>
                         <p className="card-text">Visit our online store where we offer pet accessories, pet food and nutrition products</p>
