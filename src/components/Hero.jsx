@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import cat from "../assets/cat.png"
 import husky from "../assets/husky.png"
-import furry from "../assets/furry.png"
+import horse from "../assets/horse.png"
 
 export default function Hero(){
     return(
@@ -23,7 +23,7 @@ export default function Hero(){
                     <img src={cat} alt="Slide 2"/>
                 </div>
                 <div className="carousel-item">
-                    <img src={furry} alt="Slide 3"/>
+                    <img src={horse} alt="Slide 3"/>
                 </div>
                 </div>
 
